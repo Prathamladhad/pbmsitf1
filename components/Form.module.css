@@ -1,0 +1,151 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  text-align: left;
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--bg-card);
+  border: 3px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-size: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+  border-color: var(--color-orange);
+  outline: 3px solid var(--color-orange);
+  box-shadow: 0 0 0 2px rgba(230, 159, 0, 0.2);
+}
+
+.textarea {
+  min-height: 100px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 10px;
+  border-top: 2px solid var(--border-color);
+  padding-top: 20px;
+}
+
+.submitBtn {
+  background-color: var(--color-blue);
+  color: var(--bg-card);
+  border: 2px solid var(--text-primary);
+  border-radius: var(--radius-sm);
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, outline 0.2s;
+}
+
+.submitBtn:hover,
+.submitBtn:focus {
+  background-color: var(--color-sky);
+  color: var(--text-primary);
+  outline: 3px solid var(--color-orange);
+}
+
+.cancelBtn {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 2px solid var(--text-primary);
+  border-radius: var(--radius-sm);
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, outline 0.2s;
+}
+
+.cancelBtn:hover,
+.cancelBtn:focus {
+  background-color: var(--color-orange);
+  outline: 3px solid var(--color-orange);
+}
+
+/* Helper styles for items in list forms */
+.listItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  background-color: var(--bg-card);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  margin-bottom: 8px;
+}
+
+.listInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.listItemName {
+  font-weight: bold;
+}
+
+.listItemRange {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.listActions {
+  display: flex;
+  gap: 8px;
+}
+
+.listBtn {
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-weight: bold;
+  cursor: pointer;
+  border: 1px solid var(--text-primary);
+  font-size: 0.9rem;
+  transition: background-color 0.2s, outline 0.2s;
+}
+
+.editBtn {
+  background-color: var(--bg-secondary);
+}
+.editBtn:hover,
+.editBtn:focus {
+  background-color: var(--color-orange);
+  outline: 2px solid var(--color-orange);
+}
+
+.deleteBtn {
+  background-color: var(--color-purple);
+  color: var(--text-primary);
+}
+.deleteBtn:hover,
+.deleteBtn:focus {
+  background-color: var(--color-vermillion);
+  color: var(--bg-card);
+  outline: 2px solid var(--color-orange);
+}
